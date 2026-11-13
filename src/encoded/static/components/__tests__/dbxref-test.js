@@ -722,8 +722,8 @@ describe('Test individual dbxref types', () => {
 
         it('has the correct links', () => {
             expect(dbxLinks.length).toBe(2);
-            expect(dbxLinks.at(0).prop('href')).toEqual('https://enhancer.lbl.gov/cgi-bin/imagedb3.pl?form=presentation&show=1&experiment_id=10&organism_id=1');
-            expect(dbxLinks.at(1).prop('href')).toEqual('https://enhancer.lbl.gov/cgi-bin/imagedb3.pl?form=presentation&show=1&experiment_id=1694&organism_id=2');
+            expect(dbxLinks.at(0).prop('href')).toEqual('https://enhancer.lbl.gov/vista/element?vistaId=hs10');
+            expect(dbxLinks.at(1).prop('href')).toEqual('https://enhancer.lbl.gov/vista/element?vistaId=mm1694');
         });
     });
 
